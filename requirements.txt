@@ -3,3 +3,7 @@ aiohttp
 google-genai
 pillow
 curl_cffi
+fastapi
+uvicorn
+httpx
+beautifulsoup4
